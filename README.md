@@ -1,26 +1,30 @@
-## Bem-vindo(a) ao perfil do EduRibas1 😁
+# Edu Ribas
 
- <div>
-   <a href="https://github.com/EduRibas1">
-   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=EduRibas1&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EduRibas1
-&layout=compact&langs_count=6&theme=tokyonight"/>
-</div>
-<div style="display: inline_block"><br>
-  <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-</div>
- 
- <br>
- 
-<div> 
-  <a href="https://www.youtube.com/@EduRibas1" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
-  <a href="https://instagram.com/edu_ribas_1" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href="https://discord.gg/cGKJG4Duma" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
-  <a href="mailto:erguitars1@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/eduardo-ribas-8b76092ab/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
- 
-  ![Snake animation](https://github.com/EduRibas1/EduRibas1/blob/output/github-contribution-grid-snake.svg)
+Estudei front-end no curso DevQuest (HTML, CSS e JavaScript). Hoje desenvolvo ferramentas para resolver problemas práticos: controle financeiro para vendedores online, um bot de Discord para lives e automações para produção de vídeos.
 
-</div>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+
+## Projetos em destaque
+
+| Projeto | O que é | Tecnologias | Código |
+| --- | --- | --- | --- |
+| Lucra | Sistema de controle financeiro para vendedores online | NestJS, Prisma, Next.js, Tailwind, MariaDB | Privado |
+| Bot de palpites | Bot de Discord de palpites para lives | Node.js, discord.js | [bot-palpites-discord](https://github.com/EduRibas1/bot-palpites-discord) |
+| Ferramentas de vídeo | Ferramentas de apoio à produção de vídeos | Python, Remotion | Não publicado |
+
+## Exercícios de estudo
+
+| Repositório | O que é | Tecnologias |
+| --- | --- | --- |
+| [projeto-mario](https://github.com/EduRibas1/projeto-mario) ([ver no ar](https://eduribas1.github.io/projeto-mario/)) | Página do filme Super Mario Bros. com vídeo de fundo e trailer em janela modal | HTML, CSS, JavaScript |
+| [Projeto-X-men](https://github.com/EduRibas1/Projeto-X-men) | Seleção de personagens dos X-Men | HTML, CSS, JavaScript |
+| [Projeto-Landing-Page](https://github.com/EduRibas1/Projeto-Landing-Page) | Landing page de uma agência fictícia | HTML, CSS |
+| [projeto-workshop](https://github.com/EduRibas1/projeto-workshop) | Card de pré-visualização de NFT | HTML, CSS |
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/eduardo-ribas-8b76092ab/) · [YouTube](https://www.youtube.com/@EduRibas1) · [Instagram](https://instagram.com/edu_ribas_1) · [Discord](https://discord.gg/cGKJG4Duma) · [E-mail](mailto:erguitars1@gmail.com)
